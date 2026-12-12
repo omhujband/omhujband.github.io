@@ -42,7 +42,7 @@ export default function CertificationsPage() {
         {extendedCertifications.map((cert, index) => (
           <article
             key={cert.id}
-            className="cert-card glass-panel rounded-xl p-6 relative overflow-hidden interactive-element group flex flex-col h-full animate-fade-up"
+            className="cert-card bg-zinc-surface border border-zinc-border rounded-xl p-6 relative overflow-hidden interactive-element group flex flex-col h-full animate-fade-up"
             style={{ animationDelay: `${index * 100}ms` }}
           >
             <Link to={`/document?url=${encodeURIComponent(cert.url)}`} className="absolute top-4 right-4 text-zinc-text-secondary opacity-50 group-hover:opacity-100 group-hover:text-primary transition-all hover-target z-20">
@@ -68,7 +68,7 @@ export default function CertificationsPage() {
 
         {/* Placeholder for Future Certification */}
         <article
-          className="cert-card glass-panel rounded-xl p-6 relative overflow-hidden interactive-element group flex flex-col h-full border-dashed border-2 opacity-60 animate-fade-up"
+          className="cert-card bg-zinc-surface border-zinc-border rounded-xl p-6 relative overflow-hidden interactive-element group flex flex-col h-full border-dashed border-2 opacity-60 animate-fade-up"
           style={{ animationDelay: `${extendedCertifications.length * 100}ms` }}
         >
           <div className="absolute top-4 right-4 text-zinc-text-secondary opacity-50 transition-all">

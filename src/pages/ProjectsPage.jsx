@@ -77,17 +77,17 @@ export default function ProjectsPage() {
       <section className="mb-section-gap animate-fade-up flex flex-col items-center">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 w-full max-w-4xl mb-12">
           {/* Card 1 */}
-          <div className="glass-panel rounded-xl border border-primary/20 p-8 text-center transition-all duration-300 hover:-translate-y-1 hover:bg-surface-variant/20 glow-hover hover-target">
+          <div className="bg-zinc-surface rounded-xl border border-primary/20 p-8 text-center transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 glow-hover hover-target">
             <h3 className="font-hero-display-mobile text-hero-display-mobile text-zinc-text-primary mb-2">5</h3>
             <p className="font-label-mono text-label-mono text-zinc-text-secondary uppercase tracking-widest">Featured Projects</p>
           </div>
           {/* Card 2 */}
-          <div className="glass-panel rounded-xl border border-primary/20 p-8 text-center transition-all duration-300 hover:-translate-y-1 hover:bg-surface-variant/20 glow-hover hover-target">
+          <div className="bg-zinc-surface rounded-xl border border-primary/20 p-8 text-center transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 glow-hover hover-target">
             <h3 className="font-hero-display-mobile text-hero-display-mobile text-zinc-text-primary mb-2">20+</h3>
             <p className="font-label-mono text-label-mono text-zinc-text-secondary uppercase tracking-widest">Experiments</p>
           </div>
           {/* Card 3 */}
-          <div className="glass-panel rounded-xl border border-primary/20 p-8 text-center transition-all duration-300 hover:-translate-y-1 hover:bg-surface-variant/20 glow-hover hover-target">
+          <div className="bg-zinc-surface rounded-xl border border-primary/20 p-8 text-center transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 glow-hover hover-target">
             <h3 className="font-hero-display-mobile text-hero-display-mobile text-zinc-text-primary mb-2">∞</h3>
             <p className="font-label-mono text-label-mono text-zinc-text-secondary uppercase tracking-widest">Always Building</p>
           </div>

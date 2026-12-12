@@ -38,7 +38,7 @@ export default function AboutPage() {
       {/* Bento Grid for Details */}
       <section className="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-section-gap">
         {/* Education Card */}
-        <div className="glass-panel md:col-span-8 p-8 rounded-lg relative overflow-hidden group animate-fade-up">
+        <div className="bg-zinc-surface border border-zinc-border md:col-span-8 p-8 rounded-lg relative overflow-hidden group animate-fade-up">
           <h2 className="font-label-mono text-label-mono text-zinc-text-secondary uppercase tracking-widest mb-6 flex items-center gap-2">
             <span className="material-symbols-outlined text-primary text-[16px]">school</span> Education
           </h2>
@@ -55,7 +55,7 @@ export default function AboutPage() {
         </div>
 
         {/* Certifications Card */}
-        <div className="glass-panel md:col-span-4 p-8 rounded-lg animate-fade-up delay-100">
+        <div className="bg-zinc-surface border border-zinc-border md:col-span-4 p-8 rounded-lg animate-fade-up delay-100">
           <h2 className="font-label-mono text-label-mono text-zinc-text-secondary uppercase tracking-widest mb-6 flex items-center gap-2">
             <span className="material-symbols-outlined text-primary text-[16px]">verified</span> Certifications
           </h2>
@@ -70,7 +70,7 @@ export default function AboutPage() {
         </div>
 
         {/* Experience Card */}
-        <div className="glass-panel md:col-span-12 p-8 rounded-lg mt-gutter animate-fade-up delay-200">
+        <div className="bg-zinc-surface border border-zinc-border md:col-span-12 p-8 rounded-lg mt-gutter animate-fade-up delay-200">
           <h2 className="font-label-mono text-label-mono text-zinc-text-secondary uppercase tracking-widest mb-8 flex items-center gap-2">
             <span className="material-symbols-outlined text-primary text-[16px]">work</span> Experience
           </h2>

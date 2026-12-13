@@ -21,10 +21,22 @@ export const aboutData = {
   experience: [
     {
       role: "Web Development Intern",
+      company: "InAmigos Foundation (IAF)",
+      date: "Oct 2026",
+      description: "Completed a task-based Web Development Internship at InAmigos Foundation, involving practical assignments focused on website development and design."
+    },
+    {
+      role: "Flutter Development Intern",
+      company: "Cloud Counselage Pvt. Ltd.",
+      date: "Dec 2025 - Jan 2026",
+      description: "Developed GradNet, a student-focused professional networking mobile application, as part of my Flutter Development Internship."
+    },
+    {
+      role: "Web Development Intern",
       company: "V2V Edtech",
       date: "Summer 2023",
       description: "Developed full-stack web application modules using PHP and MySQL, enabling user registration, feedback collection, and administrative data management."
-    }
+    },
     // Un-comment the below code if you want to add more experience
     // {
     //   role: "Undergraduate Research Assistant",

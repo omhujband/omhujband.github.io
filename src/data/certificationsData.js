@@ -9,7 +9,7 @@ export const certificationsData = {
     {
       id: "paper-publish",
       title: "Research Paper Published",
-      organization: "IJIRMF",
+      organization: "International Journal for Innovative Research in Multidisciplinary Field",
       date: "OCT 2026",
       description:
         "Demonstrates research and technical competency in machine learning, real-time YouTube video analytics, and sentiment classification, validated through successful publication as a co-author in IJIRMF at ICRMRI-2026.",

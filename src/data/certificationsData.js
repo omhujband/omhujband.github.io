@@ -7,6 +7,17 @@ export const certificationsData = {
   },
   items: [
     {
+      id: "paper-publish",
+      title: "Research Paper Published",
+      organization: "IJIRMF",
+      date: "OCT 2026",
+      description:
+        "Demonstrates research and technical competency in machine learning, real-time YouTube video analytics, and sentiment classification, validated through successful publication as a co-author in IJIRMF at ICRMRI-2026.",
+      tags: ["Research Paper", "IJIRMF"],
+      icon: "open_in_new",
+      url: "https://drive.google.com/file/d/1iEcB8VNk6Cj4vJsKCYfQnG_WpDcEarTs/preview"
+    },
+    {
       id: "python-dev",
       title: "Python Developer",
       organization: "Sololearn",

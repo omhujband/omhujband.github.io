@@ -13,9 +13,14 @@ export const aboutData = {
   },
   certifications: [
     {
-      title: "Python Developer",
-      organization: "Sololearn",
+      title: "Research Paper Published",
+      organization: "IJIRMF",
       year: "2026"
+    },
+    {
+      title: "MSBTE Technical Quiz Competition",
+      organization: "MSBTE",
+      year: "2024"
     }
   ],
   experience: [

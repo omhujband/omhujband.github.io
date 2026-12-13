@@ -3,7 +3,7 @@ export const certificationsData = {
     title: "Certifications &",
     titleBreak: "Achievements",
     description:
-      "Continuous learning is the foundation of robust systems thinking. These certifications represent formal validation of practical, architectural, and operational engineering capabilities."
+      "Continuous learning is the foundation of robust systems thinking. These achievements reflect a commitment to technical research, practical software development, and continuous improvement, demonstrating both theoretical understanding and applied engineering capabilities."
   },
   items: [
     {
